@@ -3,7 +3,7 @@
 <img src="https://nickledesma.benielstudio.app/img/nick.jpg" width="130" alt="Nick Ledesma" style="border-radius:50%">
 
 # Nick Ledesma
-### Software Engineer | Mobile, Full-Stack & IA Aplicada
+### Software & Product Engineer · Founder of Beniel Studio
 
 7+ years shipping mobile apps · Ayacucho, Peru (UTC−5) · remote-first
 
