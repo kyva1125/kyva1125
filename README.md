@@ -3,7 +3,7 @@
 <img src="https://nickledesma.benielstudio.app/img/nick.jpg" width="130" alt="Nick Ledesma" style="border-radius:50%">
 
 # Nick Ledesma
-### Senior Mobile Engineer — Android (Kotlin, Jetpack Compose) & Flutter
+### Software Engineer | Mobile, Full-Stack & IA Aplicada
 
 7+ years shipping mobile apps · Ayacucho, Peru (UTC−5) · remote-first
 
@@ -13,7 +13,7 @@
 
 ---
 
-I build the parts of mobile that break in the field, not in demos: **offline-first sync**, **background GPS** on low-end devices, **Bluetooth and hardware bridges** through native Kotlin channels, and **performance**.
+At Beniel Studio I build mobile and web products. My mobile work includes **offline-first sync**, **background GPS** on low-end devices, **Bluetooth and hardware bridges** through native Kotlin channels, and **performance**. I also build web interfaces and APIs with React, TypeScript, and Node.js, and use applied AI in product and engineering workflows.
 
 ## In production
 
