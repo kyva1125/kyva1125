@@ -13,7 +13,11 @@
 
 ---
 
-At Beniel Studio I build mobile and web products. My mobile work includes **offline-first sync**, **background GPS** on low-end devices, **Bluetooth and hardware bridges** through native Kotlin channels, and **performance**. I also build web interfaces and APIs with React, TypeScript, and Node.js, and use applied AI in product and engineering workflows.
+At Beniel Studio I build custom web systems, mobile apps, and automations for service businesses. I can help you track quotes and follow-ups, support field teams, or connect tools you already use.
+
+[Tell me about your project on WhatsApp](https://wa.me/51910486668?text=Hola%2C%20Nick.%20Soy%20%5Bnombre%5D%20de%20%5Bempresa%5D.%20Quiero%20mejorar%20este%20proceso%3A%20)
+
+ My mobile work includes **offline-first sync**, **background GPS** on low-end devices, **Bluetooth and hardware bridges** through native Kotlin channels, and **performance**. I also build web interfaces and APIs with React, TypeScript, and Node.js, and use applied AI in product and engineering workflows.
 
 ## In production
 
